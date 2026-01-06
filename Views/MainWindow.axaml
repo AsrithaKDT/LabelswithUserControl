@@ -1,0 +1,42 @@
+﻿<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:vm="using:LabelswithUserControl.ViewModels"
+        xmlns:s="using:LabelswithUserControl.Views"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d"
+        x:Class="LabelswithUserControl.Views.MainWindow"
+        xmlns:local="using:LabelswithUserControl.Views"
+        x:DataType="vm:MainWindowViewModel"
+        d:DesignWidth="800"
+        d:DesignHeight="450"
+        Title="LabelswithUserControl">
+ <Grid>
+        <!-- Scrollable & responsive -->
+        <ScrollViewer HorizontalScrollBarVisibility="Disabled"
+                      VerticalScrollBarVisibility="Auto">
+
+            <ItemsControl ItemsSource="{Binding Cameras}"
+                          HorizontalAlignment="Stretch"
+                          VerticalAlignment="Stretch">
+
+                <!-- Responsive panel -->
+                <ItemsControl.ItemsPanel>
+                    <ItemsPanelTemplate>
+                        <WrapPanel Orientation="Horizontal"
+                                   HorizontalAlignment="Center"/>
+                    </ItemsPanelTemplate>
+                </ItemsControl.ItemsPanel>
+
+                <!-- Camera item -->
+                <ItemsControl.ItemTemplate>
+                    <DataTemplate>
+                        <local:ImageUserControl />
+                    </DataTemplate>
+                </ItemsControl.ItemTemplate>
+
+            </ItemsControl>
+        </ScrollViewer>
+    </Grid>
+
+</Window>

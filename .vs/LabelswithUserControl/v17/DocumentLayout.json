@@ -1,0 +1,84 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\asritha.k\\source\\repos\\WPF-1\\LabelswithUserControl\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F3CF9FF4-0680-4BEB-BAA6-149D5E67BF97}|LabelswithUserControl.csproj|c:\\users\\asritha.k\\source\\repos\\wpf-1\\labelswithusercontrol\\views\\imageusercontrol.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{F3CF9FF4-0680-4BEB-BAA6-149D5E67BF97}|LabelswithUserControl.csproj|solutionrelative:views\\imageusercontrol.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3CF9FF4-0680-4BEB-BAA6-149D5E67BF97}|LabelswithUserControl.csproj|c:\\users\\asritha.k\\source\\repos\\wpf-1\\labelswithusercontrol\\views\\mainwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{F3CF9FF4-0680-4BEB-BAA6-149D5E67BF97}|LabelswithUserControl.csproj|solutionrelative:views\\mainwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3CF9FF4-0680-4BEB-BAA6-149D5E67BF97}|LabelswithUserControl.csproj|c:\\users\\asritha.k\\source\\repos\\wpf-1\\labelswithusercontrol\\viewmodels\\mainwindowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3CF9FF4-0680-4BEB-BAA6-149D5E67BF97}|LabelswithUserControl.csproj|solutionrelative:viewmodels\\mainwindowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F3CF9FF4-0680-4BEB-BAA6-149D5E67BF97}|LabelswithUserControl.csproj|c:\\users\\asritha.k\\source\\repos\\wpf-1\\labelswithusercontrol\\viewmodels\\cameraviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3CF9FF4-0680-4BEB-BAA6-149D5E67BF97}|LabelswithUserControl.csproj|solutionrelative:viewmodels\\cameraviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 285,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.axaml",
+              "DocumentMoniker": "C:\\Users\\asritha.k\\source\\repos\\WPF-1\\LabelswithUserControl\\Views\\MainWindow.axaml",
+              "RelativeDocumentMoniker": "Views\\MainWindow.axaml",
+              "ToolTip": "C:\\Users\\asritha.k\\source\\repos\\WPF-1\\LabelswithUserControl\\Views\\MainWindow.axaml",
+              "RelativeToolTip": "Views\\MainWindow.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-17T12:21:09.458Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ImageUserControl.axaml",
+              "DocumentMoniker": "C:\\Users\\asritha.k\\source\\repos\\WPF-1\\LabelswithUserControl\\Views\\ImageUserControl.axaml",
+              "RelativeDocumentMoniker": "Views\\ImageUserControl.axaml",
+              "ToolTip": "C:\\Users\\asritha.k\\source\\repos\\WPF-1\\LabelswithUserControl\\Views\\ImageUserControl.axaml",
+              "RelativeToolTip": "Views\\ImageUserControl.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-18T06:33:51.631Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindowViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\asritha.k\\source\\repos\\WPF-1\\LabelswithUserControl\\ViewModels\\MainWindowViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\MainWindowViewModel.cs",
+              "ToolTip": "C:\\Users\\asritha.k\\source\\repos\\WPF-1\\LabelswithUserControl\\ViewModels\\MainWindowViewModel.cs",
+              "RelativeToolTip": "ViewModels\\MainWindowViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAkwCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T12:21:09.079Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CameraViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\asritha.k\\source\\repos\\WPF-1\\LabelswithUserControl\\ViewModels\\CameraViewModel.cs",
+              "RelativeDocumentMoniker": "ViewModels\\CameraViewModel.cs",
+              "ToolTip": "C:\\Users\\asritha.k\\source\\repos\\WPF-1\\LabelswithUserControl\\ViewModels\\CameraViewModel.cs",
+              "RelativeToolTip": "ViewModels\\CameraViewModel.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAQwCEAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T06:02:17.624Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
